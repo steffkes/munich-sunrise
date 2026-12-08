@@ -234,12 +234,6 @@ useHead({
 
           <PartnerGrid class="mt-2" />
         </div>
-
-        <div class="container is-max-desktop">
-          <p class="has-text-right">
-            <a href="/impressum" class="has-text-grey-light">Impressum</a>
-          </p>
-        </div>
       </footer>
       <CompetitionsFooter :event="event" class="px-6 pb-6" />
     </div>
