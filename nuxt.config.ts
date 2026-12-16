@@ -7,7 +7,8 @@ export default defineNuxtConfig({
   features: {
     inlineStyles: false,
   },
-  extends: ["github:steffkes/competitions-layer"],
+  // install: Nuxt installiert die Abhängigkeiten des Layers (z. B. uqr)
+  extends: [["github:steffkes/competitions-layer", { install: true }]],
   modules: ["@nuxtjs/plausible"],
   plausible: {
     domain: new URL(event.url).hostname.replace(/^www\./, ""),
