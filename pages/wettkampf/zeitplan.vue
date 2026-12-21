@@ -1,14 +1,14 @@
 <script setup>
-useSeoMeta({
+useSeitenMeta({
   title: "Zeitplan",
   description: "Wann es losgeht, wann ihr oben seid und alles dazwischen.",
 });
 </script>
 
 <template>
-  <div class="my-6 px-6">
-    <div class="content">
-      <h2>Das Zeitliche</h2>
+  <section class="section">
+    <div class="container is-max-desktop">
+      <PageIntro title="Das Zeitliche" />
 
       <div class="notification is-info is-light">
         <p>
@@ -17,20 +17,21 @@ useSeoMeta({
         </p>
       </div>
 
-      <div class="has-text-grey-lighter">
-        <h3 style="color: inherit">Samstag</h3>
+      <!-- Zeitplan 2026, vorbei und deshalb blass -->
+      <div class="content has-text-grey-light">
+        <h3 class="has-text-inherit">Samstag</h3>
 
         <ul>
           <li>
-            <span class="tag is-light">05:30-06:00</span> Ausgabe der
+            <span class="tag">05:30-06:00</span> Ausgabe der
             Startnummern
           </li>
           <li>
-            <span class="tag is-light">06:30</span> Startschuss erstes Team
+            <span class="tag">06:30</span> Startschuss erstes Team
             (Anschließend ein Team alle 30 Sekunden)
           </li>
           <li>
-            <span class="tag is-light">~07:30</span> Siegerehrung (Abhängig von
+            <span class="tag">~07:30</span> Siegerehrung (Abhängig von
             der Anzahl der gemeldeten Teams)
           </li>
         </ul>
@@ -47,5 +48,5 @@ useSeoMeta({
         </p>
       </div>
     </div>
-  </div>
+  </section>
 </template>

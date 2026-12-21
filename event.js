@@ -1,7 +1,7 @@
 export const event = {
   "@context": "https://schema.org",
   "@type": "SportsEvent",
-  url: "http://www.munich-sunrise.de",
+  url: "https://www.munich-sunrise.de",
   name: "Munich Sunrise",
   description: "Feuerwehr-Treppenlauf in den Sonnenaufgang",
   startDate: "2026-07-25",
@@ -38,12 +38,5 @@ export const event = {
   ],
 };
 
-export const formattedDate = new Date(event.startDate).toLocaleDateString(
-  "de-DE",
-  {
-    weekday: "long",
-    year: "2-digit",
-    month: "2-digit",
-    day: "2-digit",
-  },
-);
+// Zeile für den Teilen-Titel, gehört nicht zu schema.org
+export const subline = event.location.name;
