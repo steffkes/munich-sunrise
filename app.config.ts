@@ -2,6 +2,9 @@
 // (github:steffkes/competitions-layer, Branch competitions-template, app.config.ts).
 export default defineAppConfig({
   competition: {
+    // Der Abendhimmel ist am Desktop dunkel genug für das Logo
+    hero: { verlauf: { desktop: false } },
+
     navigation: [
       { to: "/", label: "Startseite" },
       {
